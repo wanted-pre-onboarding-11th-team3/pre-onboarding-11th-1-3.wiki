@@ -19,13 +19,14 @@
 ex)
 git commit -m "Feat: 로그인 기능구현 완료"
 ```
+## git flow branch 전략
 
-## 🔎 Work flow
+### 🔎 Work flow
 - 공동 저장소를 개인 원격 저장소로 fork 한다.
 - origin(개인 원격 저장소), upstream(공동 원격 저장소)로 저장소를 연결한다.
 - 코드 리뷰를 통해 팀원 3명 이상의 approve 후 merge한다.
 
-## 💡 브랜치 전략
+### 💡 브랜치 전략
 - main : 배포되는 브랜치
 - develop : 배포 버전을 준비하는 브랜치
 - dev-set : 초기 설정을 작업하는 브랜치
