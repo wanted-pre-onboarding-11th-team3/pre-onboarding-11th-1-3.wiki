@@ -16,8 +16,7 @@
 | Remove | 파일 삭제 |
 
 ```
-ex)
-git commit -m "Feat: 로그인 기능구현 완료"
+ex) git commit -m "Feat: 로그인 기능구현 완료"
 ```
 ## git flow branch 전략
 
