@@ -1,4 +1,4 @@
-## ✅ commit convention
+## commit convention
 
 | type | 설명 |
 | -- | -- |
