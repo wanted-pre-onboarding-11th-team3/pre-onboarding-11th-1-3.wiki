@@ -1,6 +1,4 @@
-## commit convention
-
-- ✅ git commit 규칙
+## ✅ commit convention
 
 | type | 설명 |
 | -- | -- |
