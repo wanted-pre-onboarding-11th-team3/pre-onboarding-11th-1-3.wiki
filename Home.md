@@ -2,6 +2,7 @@ Welcome to the pre-onboarding-11th-1-3 wiki!
 
 ## Ground Rule
 - [git commit 규칙]()
+
 | type | 설명 |
 | -- | -- |
 | Feat | 새로운 기능 추가 |
@@ -16,4 +17,5 @@ Welcome to the pre-onboarding-11th-1-3 wiki!
 | Chore | 빌드 관련 코드 추가, 수정 |
 | Rename | 파일 및 폴더명 수정 |
 | Remove | 파일 삭제 |
+
 - [git flow branch 전략]()
