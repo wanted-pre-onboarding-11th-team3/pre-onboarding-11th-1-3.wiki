@@ -16,3 +16,8 @@
 | Chore | 빌드 관련 코드 추가, 수정 |
 | Rename | 파일 및 폴더명 수정 |
 | Remove | 파일 삭제 |
+
+```
+ex)
+git commit -m "Feat: 로그인 기능구현 완료"
+```
