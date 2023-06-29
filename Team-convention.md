@@ -24,7 +24,7 @@ ex) git commit -m "Feat: 로그인 기능구현 완료"
 
 ## git flow branch 전략
 
-[클릭해서 git flow와 사용방법에 대해 알아보기(https://www.notion.so/Git-flow-1c9bcde1b4c1451697e29884c528149d?pvs=4)
+[클릭해서 git flow와 사용방법에 대해 알아보기](https://www.notion.so/Git-flow-1c9bcde1b4c1451697e29884c528149d?pvs=4)
 
 ### 🔎 Work flow
 - 공동 저장소를 개인 원격 저장소로 fork 한다.
