@@ -11,6 +11,11 @@
 - [6/28(수)]()
 - [6/29(목)]()
 
+## 🤙 3팀 컨벤션
+- [commit convention](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#commit-convention)
+- [git flow 브랜치 전략](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#git-flow-branch-전략)
+
+
 ## 👍 [과제에 대한 회고]()
 
 
