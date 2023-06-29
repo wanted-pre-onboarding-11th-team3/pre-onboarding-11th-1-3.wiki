@@ -3,7 +3,7 @@
 동료학습을 통한 1주차 과제의 Best Pratice 도출 과정이 담겨있는 공간입니다.
 
 ## 👀 팀원 소개
-|[김규리]()|[노주희](https://github.com/jh1109)|[신상호]()|[정민지]()|[한승준]()|[한혜림(팀장)]()|
+|[김규리](https://github.com/ImGyuriKim)|[노주희](https://github.com/jh1109)|[신상호](https://github.com/NONONCRUST)|[정민지](https://github.com/marie-ming)|[한승준](https://github.com/hanseungjune)|[한혜림(팀장)](https://github.com/hyerimhan)|
 |---|---|---|---|---|---|
 
 ## 📝 토론 기록
