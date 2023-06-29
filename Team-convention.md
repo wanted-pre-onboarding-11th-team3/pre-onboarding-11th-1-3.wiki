@@ -18,6 +18,10 @@
 ```
 ex) git commit -m "Feat: 로그인 기능구현 완료"
 ```
+
+## coding convention
+- 스타일 컴포넌트 뒤에는 'Style', interface 뒤에는 Type을 작성한다.
+
 ## git flow branch 전략
 
 ### 🔎 Work flow
