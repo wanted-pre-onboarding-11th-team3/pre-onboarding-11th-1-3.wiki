@@ -9,7 +9,7 @@
 ## 📝 토론 기록
 - [6/27(화)](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/6-27(%ED%99%94),-%ED%86%A0%EB%A1%A0-%EA%B8%B0%EB%A1%9D)
 - [6/28(수)]()
-- [6/29(목)]()
+- [6/29(목)](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/6-29(%EB%AA%A9),-%ED%86%A0%EB%A1%A0-%EA%B8%B0%EB%A1%9D)
 
 ## 🤙 3팀 컨벤션
 - [commit convention](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#commit-convention)
