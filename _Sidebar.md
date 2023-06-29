@@ -1,7 +1,18 @@
-# 1. 🏚️ 홈
-[홈으로 바로 가기](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki)
+# 1. 🏚️ [홈](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki)
 
-# 2. 🫱🏻‍🫲🏻 팀 컨벤션
+## 2. Progress
+<details>
+<summary> 토론 기록 </summary>
+
+- [6/27(화)]()
+- [6/28(수)]()
+- [6/29(목)]()
+
+</details>
+
+## 3. 🫱🏻‍🫲🏻 팀 컨벤션
 + [commit convention](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#commit-convention)
 + [git flow 브랜치 전략](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#git-flow-branch-전략)
+
+## 4. [회고]()
 
