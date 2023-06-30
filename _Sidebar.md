@@ -10,7 +10,7 @@
 
 </details>
 
-## 3. 🫱🏻‍🫲🏻 팀 컨벤션
+## 3. 🎖️ 팀 컨벤션
 + [commit convention](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#commit-convention)
 + [coding convention](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention)
 + [git flow 브랜치 전략](https://github.com/wanted-pre-onboarding-11th-team3/pre-onboarding-11th-1-3/wiki/Team-convention#git-flow-branch-전략)
